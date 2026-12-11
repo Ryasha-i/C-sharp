@@ -56,6 +56,6 @@ for (int i = 1; i < 11; i++)
     } 
     else
     {
-        Console.WriteLine($"Результат умножения: {i * 7}");
+        Console.WriteLine($"Результат умножения: {2 * 7}");
     }
 }
